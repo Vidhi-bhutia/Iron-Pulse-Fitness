@@ -1,0 +1,5 @@
+{
+  "name": "Iron Pulse Fitness",
+  "description": "A bold and energetic fitness website for Iron Pulse Fitness in Baner, Pune.",
+  "requestFramePermissions": ["geolocation"]
+}
